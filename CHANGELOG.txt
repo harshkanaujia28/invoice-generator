@@ -1,0 +1,19 @@
+CHANGELOG
+Invoice Generator SaaS UI Template
+
+Version 1.0.0 – Initial Release
+--------------------------------
+• Initial release of invoice generator UI template
+• Invoice creation form layout
+• Client and line item input sections
+• Invoice preview panel
+• Modern SaaS dashboard styling
+• Responsive design
+• Built with Next.js and Tailwind CSS
+
+Notes:
+- Frontend-only UI template
+- No backend or PDF generation included
+
+Copyright © 2025
+UV IMMERSE
